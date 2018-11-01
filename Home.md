@@ -13,7 +13,7 @@ This tutorial is a review of some basic UNIX commands such as creating  director
 saving and read files from the command line and some useful commands to keep in mind 
 when working with MSU HPCC. 
 
-> [Tutorial 1: Basic Unix Commands](file:///media/velezdeb/D4E6-57FD/HPC/Tutorial_I_Basic_UNIX_Commands/Tutorial_I_Basic_UNIX_Commands.html)
+> [Tutorial 1: Basic Unix Commands](https://htmlpreview.github.io/?https://github.com/NMDL-MSU/Tutorials/blob/master/Tutorial_I_Basic_UNIX_Commands.html)
 
 
 
