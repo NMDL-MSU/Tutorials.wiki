@@ -11,7 +11,7 @@ This tutorial is a review of some basic UNIX commands such as creating directori
 ### Tutorial 2: RNA-Seq Pipeline Assessing Read Quality
 In this tutorial we will go over the first step in an RNA-Seq pipeline, assessing read quality.
 
->[Tutorial 2: RNA-Seq Pipeline Assessing Read Quality](https://htmlpreview.github.io/?https://github.com/NMDL-MSU/Tutorials/blob/master/Tutorial_I_Basic_UNIX_Commands.html)
+>[Tutorial 2: RNA-Seq Pipeline Assessing Read Quality](https://htmlpreview.github.io/?https://github.com/NMDL-MSU/Tutorials/blob/master/Tutorial_II_Assessing_Read_Quality.html)
 
 
 
