@@ -4,15 +4,19 @@ This page will help you navigate modules to process RNA-seq data with a bioinfor
 
 ### Module 1: Basic Unix Commands
 
-This tutorial is a review of some basic UNIX commands such as creating directories, saving and reading files from the command line and some useful commands to keep in mind when working with HPC. 
+This tutorial is a review of some basic UNIX commands such as creating directories, saving and reading files from the command line, and some useful commands to keep in mind when working with HPC. 
 
 > [Module 1: Basic Unix Commands](https://htmlpreview.github.io/?https://github.com/NMDL-MSU/Tutorials/blob/master/Module_1_Basic_UNIX_Commands.html)
 
 ### Module 2: Assessing Read Quality
-In this tutorial we will go over the first step in an RNA-Seq pipeline, assessing read quality.
+In this tutorial, we will go over the first step in an RNA-Seq pipeline, assessing read quality.
 
 >[Module 2: Assessing Read Quality](https://htmlpreview.github.io/?https://github.com/NMDL-MSU/Tutorials/blob/master/Module_2_Assessing_Read_Quality.html)
 
+### Module 3: Illumina Adapter Trimming and Quality Filtering
+In this tutorial, we will trim adapter sequences and perform base quality filtering of raw RNA sequencing reads.
+
+>[Module 3: Adapter Trimming and Quality Filtering](https://htmlpreview.github.io/?https://github.com/NMDL-MSU/Tutorials/blob/master/Module_3_Adapter_Quality_Filtering.html)
 
 
 
