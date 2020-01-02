@@ -6,7 +6,7 @@ This page will help you navigate modules to process RNA-seq data with a bioinfor
 
 This tutorial is a review of some basic UNIX commands such as creating directories, saving and reading files from the command line and some useful commands to keep in mind when working with HPC. 
 
-> [Module 1: Basic Unix Commands](https://htmlpreview.github.io/?https://github.com/NMDL-MSU/Tutorials/blob/master/Tutorial_I_Basic_UNIX_Commands.html)
+> [Module 1: Basic Unix Commands](https://htmlpreview.github.io/?https://github.com/NMDL-MSU/Tutorials/blob/master/Module_1_Basic_UNIX_Commands.html)
 
 ### Module 2: Assessing Read Quality
 In this tutorial we will go over the first step in an RNA-Seq pipeline, assessing read quality.
