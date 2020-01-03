@@ -18,5 +18,9 @@ In this tutorial, we will trim adapter sequences and perform base quality filter
 
 >[Module 3: Adapter Trimming and Quality Filtering](https://htmlpreview.github.io/?https://github.com/NMDL-MSU/Tutorials/blob/master/Module_3_Adapter_Quality_Filtering.html)
 
+### Module 4: RNA Sequence Alignment
+In this tutorial, we will cover how to download a reference genome, build a reference index with Bowtie2 and short read alignment with HISAT.
+
+>[Module 3: Adapter Trimming and Quality Filtering](https://htmlpreview.github.io/?https://github.com/NMDL-MSU/Tutorials/blob/master/Module_4_Sequence_Alignment.html)
 
 
