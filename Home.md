@@ -26,5 +26,5 @@ In this tutorial, we will cover how to download a reference genome, build a refe
 ### Module 5: Assemble Potential Transcripts
 In this tutorial, we will cover how to assemble each bam file into potential transcripts. 
 
-
+>[Module 5: Sequence Alignment](https://htmlpreview.github.io/?https://github.com/NMDL-MSU/Tutorials/blob/master/Module_5_Build_Transcriptomes.html)
 
