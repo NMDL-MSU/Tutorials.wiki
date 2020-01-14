@@ -28,3 +28,7 @@ In this tutorial, we will cover how to assemble each bam file into potential tra
 
 >[Module 5: Sequence Alignment](https://htmlpreview.github.io/?https://github.com/NMDL-MSU/Tutorials/blob/master/Module_5_Build_Transcriptomes.html)
 
+### Module 6: Quantify Gene Expression
+In this tutorial, we will quantify individual gene profiles. 
+
+>[Module 6: Quantify Genes](https://htmlpreview.github.io/?https://github.com/NMDL-MSU/Tutorials/blob/master/Module_6_Quantify_Gene_Expression.html)
