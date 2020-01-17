@@ -35,6 +35,6 @@ In this tutorial, we will quantify individual gene profiles.
 
 ### Module 7: Alignment Statistics
 
-In this tutorial, we will review the performance of the RNA-seq pipeline. 
+In this tutorial, we will review the performance of the RNA-seq pipeline. A preview of this descriptive analysis can been seen [here](https://htmlpreview.github.io/?https://github.com/NMDL-MSU/Tutorials/blob/master/Descriptive_Analysis_RER_Thoroughbred.html)
 
 >[Module 7: Alignment Statistics](https://htmlpreview.github.io/?https://github.com/NMDL-MSU/Tutorials/blob/master/Module_7_Alignment_Statistics.html)
