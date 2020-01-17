@@ -32,3 +32,9 @@ In this tutorial, we will cover how to assemble each bam file into potential tra
 In this tutorial, we will quantify individual gene profiles. 
 
 >[Module 6: Quantify Genes](https://htmlpreview.github.io/?https://github.com/NMDL-MSU/Tutorials/blob/master/Module_6_Quantify_Gene_Expression.html)
+
+### Module 7: Alignment Statistics
+
+In this tutorial, we will review the performance of the RNA-seq pipeline. 
+
+>[Module 7: Alignment Statistics](https://htmlpreview.github.io/?https://github.com/NMDL-MSU/Tutorials/blob/master/Module_7_Alignment_Statistics.html)
